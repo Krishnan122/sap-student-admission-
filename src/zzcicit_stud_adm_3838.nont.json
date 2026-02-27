@@ -1,0 +1,11 @@
+{
+  "formatVersion": "1",
+  "header": {
+    "description": "SAP Object Node Type ZZCICIT_STUD_ADM_3838",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "name": "ZZCICIT_STUD_ADM_3838",
+  "sapObjectType": "ZZCICIT_STUD_ADM_3838",
+  "rootNode": true
+}
